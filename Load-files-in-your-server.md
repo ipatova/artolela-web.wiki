@@ -15,6 +15,7 @@ Files that you should load on server:
 * process.php
 * s.css
 * style.css
+
 Folders that you should load on server:
 * /fancybox
 * /preparation
