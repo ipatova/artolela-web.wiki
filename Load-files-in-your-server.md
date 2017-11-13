@@ -7,8 +7,8 @@ Files that you should load on server:
 * about.php
 * answers.php
 * answers.txt
-* check.php
 * choice.php
+* index.php
 * file.txt
 * level.php
 * logo1.png
