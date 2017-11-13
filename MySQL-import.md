@@ -32,4 +32,4 @@ Select your database in PhpMyAdmin left panel. Open the tab "Import" in PhpMyAdm
 Select file "sql/pictures.sql" in the directory, in which you unzip this project and click "Next". After some time this file will be processed, and the necessary tables appear in the database with the corresponding records.
 
 # config.php #
-Open directory in which you unzip this project. Select file "preparation/config.php". Change with file by your server login, server password, and name of database.
+Open directory in which you unzip this project. Select file "preparation/config.php". Change this file by your server login, server password, and name of database.
