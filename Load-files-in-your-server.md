@@ -1,5 +1,5 @@
 # Introduction #
-What files of this project you should load on yor server
+What files of this project you should load on your server
 
 # Load files #
 If you created your database and change file "config.php", you need to load files on your server.
