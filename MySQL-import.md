@@ -8,7 +8,7 @@ D:\artolela-web-master
 ```
 
 # Create Database #
-Open "Databases" on yor server, e.g.
+Open "Databases" on your server, e.g.
 
 ![](https://github.com/ipatova/my/blob/master/databases.png)
 
