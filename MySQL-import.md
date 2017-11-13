@@ -29,5 +29,5 @@ Select your database in PhpMyAdmin left panel. Open the tab "Import" in PhpMyAdm
 
 ![](https://github.com/ipatova/my/blob/master/import.png)
 
-Select file "sql/pictures.sql" in the directory, in which you unzip this project and click "Next". 
+Select file "sql/pictures.sql" in the directory, in which you unzip this project and click "Next". After some time this file will be processed, and the necessary tables appear in the database with the corresponding records.
 
