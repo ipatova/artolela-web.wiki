@@ -6,16 +6,17 @@ If you created your database and change file "config.php", you need to load file
 Files that you should load on server:
 * about.php
 * answers.php
-* answers.txt
-* choice.php
-* file.txt
+* check.php
 * index.php
 * level.php
-* logo1.png
+* ni.png
 * process.php
-* s.css
-* style.css
 
 Folders that you should load on server:
+* /css
 * /fancybox
+* /js
+* /json
 * /preparation
+* /python
+* /sql
