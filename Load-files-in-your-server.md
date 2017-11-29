@@ -16,7 +16,4 @@ Folders that you should load on server:
 * /css
 * /fancybox
 * /js
-* /json
 * /preparation
-* /python
-* /sql
